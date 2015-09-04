@@ -19,7 +19,14 @@ After you press Save button, the file list gets focus, meaning you can use arrow
 * Types option allows to sort images by extension. The last option, "Mask", uses the mask field next to it in order to show specific files when you need it. Generate Mask button next to it generates mask depending on currently selected tags, allowing you quickly find needed pictures.
 
 An example: if you want to see all SFW Profile pictures in a tagged pack, you should select SFW and Profile flags, press generate mask button and select Mask option. The tagger will show you all files with those tags.
+Of course you can manually edit mask filed too if needed.
 
 * Show File button opens windows explorer and shows you the currently selected picture. This is useful when you want to edit it for example.
 * The tagger will reload the picture if you click on the image on the right. Useful if you just edited it in editor and want to check how it looks.
 * Text field above buttons shows file name without extension. It's read only, so you can use it only to copy the file name to clipboard if you need it for some reason.
+## Ini file
+The ini file is an optional thing that allows you to change some default settings. It should be called settings.ini, and should be in the same folder as the tagger. It works with both 32 and 64 bit versions alike.
+You can edit it using any text editor (I recommend notepad++).
+* Path means the path that opens when you try to open a folder in the tagger. By default it uses the folder where the tagger is located, but if you keep all your pictures in one folder, it will be wise to set it there for convenience.
+* Height and width are sizes of the tagger window when you open it. Cannot be less than 690x1250.
+* Color options allow to freely select a color for most elements of gui and text fields using RGB format (google it if you don't know how it works, it's very simple).
