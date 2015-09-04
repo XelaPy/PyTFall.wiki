@@ -17,7 +17,9 @@ After you press Save button, the file list gets focus, meaning you can use arrow
 * Refresh button refreshes the file list. Use it if you added or removed pictures in the currently opened folder.
 * Up and Down buttons serve to select previous or next pictures in the file list. You can do it in the file list directly, but some people prefer buttons.
 * Types option allows to sort images by extension. The last option, "Mask", uses the mask field next to it in order to show specific files when you need it. Generate Mask button next to it generates mask depending on currently selected tags, allowing you quickly find needed pictures.
+
 An example: if you want to see all SFW Profile pictures in a tagged pack, you should select SFW and Profile flags, press generate mask button and select Mask option. The tagger will show you all files with those tags.
+
 * Show File button opens windows explorer and shows you the currently selected picture. This is useful when you want to edit it for example.
 * The tagger will reload the picture if you click on the image on the right. Useful if you just edited it in editor and want to check how it looks.
 * Text field above buttons shows file name without extension. It's read only, so you only can use it to copy the file name to clipboard if you need it for some reason.
