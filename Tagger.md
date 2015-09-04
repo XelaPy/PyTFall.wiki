@@ -38,3 +38,4 @@ You can edit it using any text editor (I recommend notepad++).
 * After you open a folder with images and select a picture, you can see in the window title how many pictures remain in the file list below the selected one. This way you can see how many pictures left when you tag them.
 * You can't change buttons color via settings.ini because default Delphi buttons are a wrapper around Windows buttons. And in Windows you need to change Personalization settings in order to make buttons different.
 It's possible to write your own component instead of default buttons, but it's very far from our main priorities.
+It's also possible to use any other component instead of buttons to do the same stuff, but there won't be animation of pressing on it.
