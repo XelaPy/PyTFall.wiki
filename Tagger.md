@@ -22,4 +22,4 @@ An example: if you want to see all SFW Profile pictures in a tagged pack, you sh
 
 * Show File button opens windows explorer and shows you the currently selected picture. This is useful when you want to edit it for example.
 * The tagger will reload the picture if you click on the image on the right. Useful if you just edited it in editor and want to check how it looks.
-* Text field above buttons shows file name without extension. It's read only, so you only can use it to copy the file name to clipboard if you need it for some reason.
+* Text field above buttons shows file name without extension. It's read only, so you can use it only to copy the file name to clipboard if you need it for some reason.
