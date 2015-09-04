@@ -24,6 +24,7 @@ Of course you can manually edit mask filed too if needed.
 * Show File button opens windows explorer and shows you the currently selected picture. This is useful when you want to edit it for example.
 * The tagger will reload the picture if you click on the image on the right. Useful if you just edited it in editor and want to check how it looks.
 * Text field above buttons shows file name without extension. It's read only, so you can use it only to copy the file name to clipboard if you need it for some reason.
+
 ## Ini file
 The ini file is an optional thing that allows you to change some default settings. It should be called settings.ini, and should be in the same folder as the tagger. It works with both 32 and 64 bit versions alike.
 You can edit it using any text editor (I recommend notepad++).
