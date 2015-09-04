@@ -1,6 +1,6 @@
 In order to be used in the game characters pictures should be tagged, ie renamed according to their content. For that purpose we have the tagger software.
 
-# About the tagger
+# About The Tagger
 The tagger has two versions, 32 and 64 bit. It works on vista and newer windows os (yeah, xp is not supported). It also has an optional ini file that contains some basic settings, but without it the tagger works as usual using default settings.
 ## How to use it
 * For a start you should open a folder with pictures using Open button. It will open default windows explorer dialog where you can select folders.
@@ -25,9 +25,14 @@ Of course you can manually edit mask filed too if needed.
 * The tagger will reload the picture if you click on the image on the right. Useful if you just edited it in editor and want to check how it looks.
 * Text field above buttons shows file name without extension. It's read only, so you can use it only to copy the file name to clipboard if you need it for some reason.
 
-## Ini file
+## Ini File
 The ini file is an optional thing that allows you to change some default settings. It should be called settings.ini, and should be in the same folder as the tagger. It works with both 32 and 64 bit versions alike.
 You can edit it using any text editor (I recommend notepad++).
 * Path means the path that opens when you try to open a folder in the tagger. By default it uses the folder where the tagger is located, but if you keep all your pictures in one folder, it will be wise to set it there for convenience.
 * Height and width are sizes of the tagger window when you open it. Cannot be less than 690x1250.
 * Color options allow to freely select a color for most elements of gui and text fields using RGB format (google it if you don't know how it works, it's very simple).
+
+## Additional Notes
+* It might be not safe to use Normalize option, especially on a fresh, untagged pack. If you are unlucky, there could be files that have correct format like "XXXX-YY-YY-YY-...-YY.extension", where XXXX is a hex number and YY are tags letters divided by "-". But such files unlikely will have correct tags, of course.
+* You can resize the window with mouse using bottom right corner, and both picture area and file list will become larger too. You still cannot make it smaller than 690x1250, because there will be not enough space for all elements without some extensive coding I don't want to waste time on.
+* After you open a folder with images and select a picture, you can see in the window title how many pictures remain in the file list below the selected one. This way you can see how many pictures left when you tag them.
