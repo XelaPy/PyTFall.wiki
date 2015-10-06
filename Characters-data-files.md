@@ -7,6 +7,7 @@ Every character must have a data file to be used by the game. In this article I 
 - "nickname": character nick name, optional field. If a character has a nickname of some kind, you can set it here if you want to.
 - "desc": description, optional field. You can write here a short description that will be seen at the character personal screen.
 - "gender": character gender, optional field. By default it's female, since the game does not support other genders atm. But it might change in the future.
+
 ## Personal Fields
 - "race": base character race. Since it's close to impossible to code all existing fictional races, we use the system of base races. You can find existing races in game\content\db\traits_races.json.
 When you create a character, you should pick the closest of them, even if actual character race is different. If you don't know what to pick, or won't pick a race at all, there is Unknown race for such cases.
@@ -21,6 +22,7 @@ When you create a character, you should pick the closest of them, even if actual
 - "level": initial character level. It's 1 by default.
 - "height": character height, ie the size of her sprite in the game. Can be "tall", "short" and "average". It's average by default.
 - "gold": initial amount of gold. It's 0 by default.
+
 ## Stats and Traits
 - "stats": you always can manually change character stats. If you set charisma 50 for example, the character will get additional charisma in an amount of half of the available at her level. At level one max charisma is 60, thus at level 1 she will get +30 charisma. This is a very powerful field that easily can make characters overpowered, so use it with caution.
 - "skills": initial bonuses to skills.
