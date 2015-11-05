@@ -1,7 +1,7 @@
 # General Info
 Items consist of icon and a number of fields in items data files. 
 
-Icons could be anywhere in the game folder since you have to set the path manually anyway, though we have a special folder for them, game/content/items.
+Icons could be anywhere in the game folder since you have to set the path manually anyway, though we have a special folder for them, game/content/items. We only support pngs and jpgs, though pngs are better since they have transparency which is very useful for icons.
 
 Items data files located in game/content/db, must start with "items_" part and have json extension.
 We have several jsons to separate items of various types, but in fact it doesn't matter where you add them.
