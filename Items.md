@@ -44,4 +44,9 @@ Miscs:
 - mdestruct: whether the item will be destroyed after used once or it can be used infinitely.
 - mtemp: the number of turns that have to pass before the item will work.
 
-# 
+## Gifts and Loot
+Special items that cannot be used directly. You can only sell loot, and you can sell gifts or give them to characters to increase disposition.
+Gifts have special fields.
+- dismod: base disposition change without any modifiers.
+- traits: list of modifiers for traits.
+- occupations: list of modifiers for general occupations.
