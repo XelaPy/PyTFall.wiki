@@ -19,7 +19,7 @@ Most items can only be equipped. Consumables can be used once and then disappear
 - eqchance: the higher, the more chance that the item will be equipped or used by character if she has it in her inventory.
 - hidden: whether item's properties are visible in gui or not. Can be true or false.
 - infinite: whether the item is infinite in stock when you find it in shops or not. Can be true or false.
-- slot: where this item could be equipped (or used). Can be body, wrist, weapon, smallweapon, ring, misc, loot, head, feet, consumable, cape or amulet.
+- slot: where this item could be equipped (or used). Can be body, wrist, weapon, smallweapon, ring, misc, loot, resources, head, feet, consumable, cape or amulet.
 - type: field helps to sort out items based on their options. More info will be there once we will have autoequipment/autobuying systems again.
 - mod/min/max: bonus or penalty to the current/min/max stat value.
 - mod_skills: bonus or penalty to skills.
