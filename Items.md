@@ -15,8 +15,8 @@ Most items can only be equipped. Consumables can be used once and then disappear
 - price: item's price in gold. Even if you can't buy it anywhere, it still used as a base value when you sell it.
 - sex: could be male, female or unisex. Shows whether only MC (main character), girls or anyone could use or equip the item.
 - chance: the chance to find this item in shops or during exploration.
-- badness: the more value, the less the chance that characters will buy this item in shops when they see it. Goes from 0 to 100.
-- eqchance: the more value, the more chance that the item will be equipped or used by character if she has it in her inventory.
+- badness: the higher the value, the less the chance that characters will buy this item in shops when they see it. Goes from 0 to 100.
+- eqchance: the higher, the more chance that the item will be equipped or used by character if she has it in her inventory.
 - hidden: whether item's properties are visible in gui or not. Can be true or false.
 - infinite: whether the item is infinite in stock when you find it in shops or not. Can be true or false.
 - slot: where this item could be equipped (or used). Can be body, wrist, weapon, smallweapon, ring, misc, loot, head, feet, consumable, cape or amulet.
