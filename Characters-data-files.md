@@ -14,7 +14,6 @@ When you create a character, you should pick the closest of them, even if actual
 - "full_race": actual name of character race. You can write anything here, and it will be shown in the game.
 - "personality": character archetype. You can find existing races in game\content\db\traits_personality.json. Archetype is, generally speaking, mentality and temper. They are based on Japanese terms, since Japanese artists provide us the vast majority of characters with high quality pictures. By default it's Deredere.
 - "breasts": nuff said. There could only be values like "Abnormally Large Boobs", "Big Boobs", "Average Boobs", "Small Boobs". By default it's average.
-- "body": character constitution. There could only be values like "Lolita", "Slim", "Chubby", "Athletic", "Manly". By default it's slim.
 - "color": a highly optional field, it sets the color of character name in dialogues. You can see the names of available colors in game\library\color.rpy.
 - "what_color": another highly optional field, it works just like "color", but sets the color for text said by character.
 - "arena_willing": can be true or false. It shows whether character will fight at arena on her own or not.
