@@ -12,7 +12,7 @@ To download the tagger, use these links:
 The tagger has two versions, 32 and 64 bit. It works on vista and newer windows os (yeah, xp is not supported). No idea about Linux, we never had a chance to test it. It also has an optional ini file that contains some basic settings, but without it the tagger works as usual using default settings.
 
 ## How to use it
-*Almost all interface elements have tooltips if you don't understand something.
+* Almost all interface elements have tooltips if you don't understand something.
 * For a start you should open a folder with pictures using Open button. It will open default windows explorer dialog where you can select folders.
 * After opening you will see the list of pictures in the file list. It only can see jpg/jpeg and png formats. But it cannot filter out animated jpgs and pngs, and does not support them, just like the game. If you try to select one, the tagger will throw an error (nothing bad will happen though).
 * Before beginning to tag, you need to rename all pictures. The name of a tagged picture starts with 
