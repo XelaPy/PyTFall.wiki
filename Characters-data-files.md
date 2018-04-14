@@ -1,4 +1,6 @@
-Every character must have a data file to be used by the game. In this article I will explain how this works.
+Every character must have a data file to be used by the game. Base game has a few packs to be used as examples, you can find them in game\content\chars and game\content\rchars. Data files must be in json format.
+
+In this article I will explain how jsons work.
 # Unique Characters Data Fields
 ## General Fields
 - "id": unique identifier, mandatory field. Every character should have a unique identifier without spaces (you can use underscore character "_" instead of spaces if needed) that matches the name of the folder with characters pictures. If they won't match, the character will appear in the game, but without a single picture.
