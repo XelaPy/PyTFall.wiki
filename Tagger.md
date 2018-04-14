@@ -1,7 +1,16 @@
-In order to be used in the game characters pictures should be tagged, ie renamed according to their content. For that purpose we have the tagger software.
+To be used in the game pictures should be tagged, ie renamed according to their content. It could be done manually, but it's much faster and easier to do with the help of out tagger. Base game had a few characters packs if you don't understand the idea. 
+
+Unique characters are in game/content/chars
+Random characters are in game/content/rchars
+
+To download the tagger, use these links:
+[Win 32 bit](https://www.dropbox.com/s/vslf2cs8p5ewtkj/Tag.exe?dl=0), [Win 64 bit](https://www.dropbox.com/s/n4jgckf62s25665/Tag-64.exe?dl=0)
+
+[Optional ini file](https://www.dropbox.com/s/8efmdirv5e2gce0/settings.ini?dl=0) for tagger, where path is the starting folder it opens, and in form you can set default size and color for the window. Should be in the same folder 
 
 # About The Tagger
-The tagger has two versions, 32 and 64 bit. It works on vista and newer windows os (yeah, xp is not supported). It also has an optional ini file that contains some basic settings, but without it the tagger works as usual using default settings.
+The tagger has two versions, 32 and 64 bit. It works on vista and newer windows os (yeah, xp is not supported). No idea about Linux, we never had a chance to test it. It also has an optional ini file that contains some basic settings, but without it the tagger works as usual using default settings.
+
 ## How to use it
 * For a start you should open a folder with pictures using Open button. It will open default windows explorer dialog where you can select folders.
 * After opening you will see the list of pictures in the file list. It only can see jpg/jpeg and png formats, since these are the formats supported by the game. It also can see animated jpgs and pngs since there is no way to distinguish them by extension, but the tagger is unable to show them, and will throw an error if you try to select one. The game doesn't support animated pictures too.
