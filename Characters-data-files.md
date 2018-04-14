@@ -5,29 +5,31 @@ Every character must have a data file to be used by the game. In this article I 
 - "name": character first name, mandatory field. It's mandatory because without it the game will use id instead, and usually it's not a good idea.
 - "fullname": full character name, optional field. If a character has additional names, like surname, you could use full name field to set it. It's not mandatory because the game simply will use name field everywhere without it.
 - "nickname": character nick name, optional field. If a character has a nickname of some kind, you can set it here if you want to.
-- "desc": description, optional field. You can write here a short description that will be seen at the character personal screen.
+- "desc": description, optional field. You can write here a short description that will be used at the character personal screen.
 - "gender": character gender, optional field. By default it's female, since the game does not support other genders atm. But it might change in the future.
+- "origin": where is this character from. Like, game or show name. Used to group characters by origin in some cases.
 
 ## Personal Fields
-- "race": base character race. Since it's close to impossible to code all existing fictional races, we use the system of base races. You can find existing races in game\content\db\traits_races.json.
+- "race": base character race. Since it's close to impossible to code all existing fictional races, we use the system of base races. You can find existing races in game\content\db\traits\traits_races.json.
 When you create a character, you should pick the closest of them, even if actual character race is different. If you don't know what to pick, or won't pick a race at all, there is Unknown race for such cases.
-- "full_race": actual name of character race. You can write anything here, and it will be shown in the game.
-- "personality": character archetype. You can find existing races in game\content\db\traits_personality.json. Archetype is, generally speaking, mentality and temper. They are based on Japanese terms, since Japanese artists provide us the vast majority of characters with high quality pictures. By default it's Deredere.
+- "full_race": actual name of character race. You can write anything here, and it will be visible in the game.
+- "personality": character archetype. You can find existing races in game\content\db\traits\traits_personality.json. Archetype is, generally speaking, mentality and temper. They are based on Japanese terms, since Japanese artists provided us the vast majority of characters with high quality pictures. By default it's Deredere.
 - "breasts": nuff said. There could only be values like "Abnormally Large Boobs", "Big Boobs", "Average Boobs", "Small Boobs". By default it's average.
-- "color": a highly optional field, it sets the color of character name in dialogues. You can see the names of available colors in game\library\color.rpy.
-- "what_color": another highly optional field, it works just like "color", but sets the color for text said by character.
+- "body": general constitution. Can be Slim, Chubby, Lolita, Athletic or Manly. Slim by default.
+- "color": an optional field, it sets the color of character name in dialogues. You can see the names of available colors in game\library\color.rpy.
+- "what_color": another optional field, it works just like "color", but sets the color for text said by character.
 - "arena_willing": can be true or false. It shows whether character will fight at arena on her own or not.
 - "status": can be "free" or "slave". It's fairy difficult to change the status in game, so pick wisely.
-- "level": initial character level. It's 1 by default.
+- "tier": general character power and equipment. Starts from 0. It's not wise to set it more than 4, it can be gamebreaking.
 - "height": character height, ie the size of her sprite in the game. Can be "tall", "short" and "average". It's average by default.
 - "gold": initial amount of gold. It's 0 by default.
+- "location": allows to bind character to specific location. You need to know the internal location name though, so usually you don't want to change it. It's city by default.
 
 ## Stats and Traits
-- "stats": you always can manually change character stats. If you set charisma 50 for example, the character will get additional charisma in an amount of half of the available at her level. At level one max charisma is 60, thus at level 1 she will get +30 charisma. This is a very powerful field that easily can make characters overpowered, so use it with caution.
-- "skills": initial bonuses to skills.
-- "ab_traits": traits that are forbidden for that character and can never ever be obtained by her.
-- "basetraits": character class. You can find available character classes in game\content\db\traits_class.json. A character can only have either one or two classes, and if she has only one, it becomes twice as powerful.
-- "elements": elements of magic. They give certain bonuses and penalties to both magic damage and defense, depending on magic element. A character can have as many elements as you want, but many bonuses and penalties will cancel each other, so it's not wise to give too many element traits.
-- "traits": a list of character traits. 
-- "battle_skills": a list of character battle skills
-- "magic_skills": a list of character spells
+- "basetraits": characters classes. A character can have one or two classes, you can find them in game\content\db\traits\traits_class.json
+- "default_attack_skill": the skill character uses in combat without weapons equipped. It's Fist Attack by default, but if for example character battle sprite has a sword, it makes sense to change it to sword attack.
+- "magic_skills": starting spells. By default character has none.
+- "traits": a list of character traits. You can find them in game\content\db\traits, files are traits_body, traits_elements, traits_modificators and traits_skill.
+
+# Random Characters Data Fields
+Random characters have a bit different structure. They use "random_traits" field instead of "traits", where you can set up chance for every trait to be used. If some traits are mutually exclusive, the game will ignore others if one of them was randomly selected already. They also don't have some fields like "gold" or "tier", those are controlled by the game (see examples in the rchars folder).
