@@ -21,7 +21,7 @@ When you create a character, you should pick the closest of them, even if actual
 - "color": an optional field, it sets the color of character name in dialogues. You can see the names of available colors in game\library\color.rpy.
 - "what_color": another optional field, it works just like "color", but sets the color for text said by character.
 - "arena_willing": can be true or false. It shows whether character will fight at arena on her own or not.
-- "status": can be "free" or "slave". It's fairy difficult to change the status in game, so pick wisely.
+- "status": can be "free" or "slave". It's fairy difficult to change the status in game, so pick wisely. IF you don't have this field in data file, status will be selected randomly. Also note that characters with combat classes (ie Assassin, Warrior, etc) will always be free despite this field.
 - "tier": general character power and equipment. Starts from 0. It's not wise to set it more than 4, it can be gamebreaking.
 - "height": character height, ie the size of her sprite in the game. Can be "tall", "short" and "average". It's average by default.
 - "gold": initial amount of gold. It's 0 by default.
