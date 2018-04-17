@@ -1,5 +1,8 @@
 Every character must have a data file to be used by the game. Base game has a few packs to be used as examples, you can find them in game\content\chars and game\content\rchars. Data files must be in json format.
 
+Unique characters are characters that exits in a exist in a single copy, and most of their stats are set in stone.
+Random characters can have multiple copies with different names and stats, but use the same pictures base. They have a great deal of randomization in their stats, traits and classes.
+
 In this article I will explain how jsons work.
 # Unique Characters Data Fields
 ## General Fields
@@ -34,4 +37,4 @@ When you create a character, you should pick the closest of them, even if actual
 - "traits": a list of character traits. You can find them in game\content\db\traits, files are traits_body, traits_elements, traits_modificators and traits_skill.
 
 # Random Characters Data Fields
-Random characters have a bit different structure. They use "random_traits" field instead of "traits", where you can set up chance for every trait to be used. If some traits are mutually exclusive, the game will ignore others if one of them was randomly selected already. They also don't have some fields like "gold" or "tier", those are controlled by the game (see examples in the rchars folder).
+Random characters have a bit different structure. They use "random_traits" field instead of "traits", where you can set up chance for every trait to be used. If some traits are mutually exclusive, the game will ignore others if one of them was randomly selected already. They also don't have some fields like "gold", "status" or "tier", those are controlled by the game (see examples in the rchars folder).
