@@ -34,6 +34,11 @@ When you create a character, you should pick the closest of them, even if actual
 - "basetraits": characters classes. A character can have one or two classes, you can find them in game\content\db\traits\traits_class.json
 - "default_attack_skill": the skill character uses in combat without weapons equipped. It's Fist Attack by default, but if for example character battle sprite has a sword, it makes sense to change it to sword attack.
 - "magic_skills": starting spells. By default character has none.
+You can find all attacks in game\code\be\skills.rpy.
+These lines should look like
+`        "default_attack_skill": "Fist Attack",`
+        `"magic_skills": ["Fire", "Fira"]`
+
 - "traits": a list of character traits. You can find them in game\content\db\traits, files are traits_body, traits_elements, traits_modificators and traits_skill.
 
 # Random Characters Data Fields
