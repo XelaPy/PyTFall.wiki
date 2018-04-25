@@ -6,7 +6,7 @@ More about the tagger [here](https://github.com/XelaPy/PyTFall/wiki/Tagger), but
 I suggest to load some pack into the tagger (plenty of them [here](https://www.pinkpetal.org/index.php?topic=3401.0)) and see how it looks like.
 
 Note that the packs included into release were converted into webps to make them smaller, but tagger doesn't support this format. So you can't load them into the tagger.
-However you can download their jpg/png versions using the link.
+However you can download their jpg/png versions using the link above.
 
 ## Step 3: Create character data file
 Once again I suggest to open some datafile to see how it looks like. Data files use json format, I suggest notepad+ or atom to work with them. Other editors may be unreliable.
