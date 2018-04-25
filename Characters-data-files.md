@@ -1,6 +1,6 @@
 Every character must have a data file to be used by the game. Base game has a few packs to be used as examples, you can find them in game\content\chars and game\content\rchars. Data files must be in json format.
 
-**I suggest to use notepad+ or atom to work with json file, or any other game files.**
+**I suggest to use notepad+ or atom to work with json files, or any other game files.**
 
 Unique characters are characters that exits in a single copy, and some of their attributes are set in stone, like class.
 Random characters can have multiple copies with different names and stats, but use the same pictures base. They have a great deal of randomization in their stats, traits and classes.
