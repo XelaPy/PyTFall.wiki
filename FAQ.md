@@ -8,4 +8,4 @@ Some of them can be used infinitely, some only once for every character, and som
 # Why I can't hire a character at max disposition?
 The difference between your tiers is too big. Your charisma also plays an important role.
 # Why I can't increase a stat anymore, even with items that increase max value?
-There are two max values for stats. Once can be increased with items and training. Another one is absolute, and only increases when character levels up.
+There are two max values for stats. Once can be increased with items and training. Another one is absolute and hidden, and only increases when character levels up.
