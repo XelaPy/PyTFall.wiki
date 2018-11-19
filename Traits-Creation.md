@@ -35,7 +35,7 @@ slows down speed of improving practical by 5%, but increases speed for theoretic
 - "character_trait": should be true for all traits that girls can use.
 - "MC_only_trait": should be true for all traits that **only** the main character can use.
 - "permanent": if true, trait cannot be removed without using cheats.
-- "market": if true, the trait is visible when you buy a character on slave market.
+- "market": if true, the trait is visible when you look at the character before buying her on the slave market. Traits without this field will be visible only after you buy the character.
 - "breasts": should be true for breasts traits. Character can have only one "breasts" trait.
 - "body": should be true for body traits (such as Slim). Character can have only one "body" trait.
 - "el_damage": changes elemental damage dealt **by** a character with this trait. For example
