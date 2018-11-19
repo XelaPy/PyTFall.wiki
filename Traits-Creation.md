@@ -1,7 +1,7 @@
 ## General Info
 Traits are located in json files in game/content/db/traits folder. You can add new traits to the files, or create a new json file for your traits, it doesn't matter. However, considering the game updates may rewrite existing json files, it's probably better to create your own files. Files names should start with "traits_".
 
-## Special Traits
+## Complex Traits
 Not all traits can be created easily. For instance, main personality traits control how character speaks. So if you create a new one it means you need to add lots of new dialogues to the game, which is way too much for a simple modding. Main personality traits are located in traits_personality.json.
 These traits have a special field, "personality", to separate them from others.
 
