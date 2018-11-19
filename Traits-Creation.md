@@ -17,7 +17,7 @@ All other traits can be added easily.
 
 ## Traits Fields
 Now let's talk about traits fields meaning.
-- "id" is a trait name. It will be used in interface as trait name, and it must be unique. This field is the only one that is absolutely required.
+- "id" is a trait name. It will be used in interface as trait name, and it must be unique. **This field is the only one that is absolutely required.**
 - "desc" is description shown in the game. Can be any text.
 - "icon": path to trait icon. Only personality, elements and race traits use it at the moment.
 - "blocks" is the list of traits that characters cannot have no matter what as long as they have your trait.
