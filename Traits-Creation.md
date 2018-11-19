@@ -50,9 +50,9 @@ So with
 character will have 5% less chance of evasion, but with every level the chance will increase, until it becomes +5% at level 10. You can skip levelling by setting the level to 1, for example
 `"evasion_bonus": [5, 5, 1]`
 will give +5% chance immediately at level one.
-- "defence_bonus": gives flat bonus to defence from a certain delivery type. Also expects 3 numbers just like evasion.
+- "defence_bonus": gives flat bonus to defence from a certain delivery type. Existing types are "melee", "ranged", "magic" and "status". For example, bow attacks are ranged, and poison attacks are status.
 - "defence_multiplier": multiplies defence from a certain delivery type.
-- "delivery_multiplier": multiplies damage dealt by character depending on delivery type. Existing types are "melee", "ranged" and "magic".
+- "delivery_multiplier": multiplies damage dealt by character depending on delivery type.
 - "delivery_bonus": gives flat bonus to attack of a certain delivery type.
 - "damage_multiplier": multiplies all damage dealt by a character, no matter its element and delivery type.
 - "ch_multiplier": changes the base chance of critical hit.
