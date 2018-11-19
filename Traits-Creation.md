@@ -20,7 +20,7 @@ Now let's talk about traits fields meaning.
 - "id" is a trait name. It will be used in interface as trait name, and it must be unique. **This field is the only one that is absolutely required.**
 - "desc" is description shown in the game. Can be any text.
 - "icon": path to trait icon. Only personality, elements and race traits use it at the moment.
-- "blocks" is the list of traits that characters cannot have no matter what as long as they have your trait.
+- "blocks" is the list of traits that characters cannot have no matter what as long as they have the trait.
 - "min" and "max": how trait modifies min and max values of skills, such as charisma.
 - "mod_stats": controls how trait changes current stats. 
 It has two meanings: for most stats `"charisma": [1, 2]` means that trait gives +1 to charisma every 2 levels. But for **upkeep** and **disposition** the second number is ignored, and the value applies only once. So you can write `"upkeep": [10, 0]` to increase upkeep by 10 as long as characters have this trait. Note that even though the second number is ignored, it still should be there for the sake of readable json file.
