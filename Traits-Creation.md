@@ -2,14 +2,18 @@
 Traits are located in json files in game/content/db/traits folder. You can add new traits to the files, or create a new json file for your traits, it doesn't matter. However, considering the game updates may rewrite existing json files, it's probably better to create your own files. Files names should start with "traits_".
 
 ## Complex Traits
-Not all traits can be created easily. For instance, main personality traits control how character speaks. So if you create a new one it means you need to add lots of new dialogues to the game, which is way too much for a simple modding. Main personality traits are located in traits_personality.json.
+Not all traits can be created easily. 
+
+- Main personality traits control how character speaks. So if you create a new one it means you need to add lots of new dialogues to the game, which is way too much for a simple modding. Main personality traits are located in traits_personality.json.
 These traits have a special field, "personality", to separate them from others.
 
-Race traits can be created freely, but they require icons. Races are located in traits_races.json, if you open it you will see that every trait has "icon" field. This way you specify the icon for your trait. These traits have a special field, "race", to separate them from others.
-
-Base elemental traits are hardcoded. You can find them in traits_elements.json, in the beginning of the file. In order to add new elements you need to make them meaningful by adding spells and skills using them, so it's a lot of work. Base elemental traits have a few special fields: "font_color" controls the color of text when we show damage dealt by this element; and "elemental" should be true for base elemental traits. 
+- Base elemental traits are hardcoded. You can find them in traits_elements.json, in the beginning of the file. In order to add new elements you need to make them meaningful by adding spells and skills using them, so it's a lot of work. Base elemental traits have a few special fields: "font_color" controls the color of text when we show damage dealt by this element; and "elemental" should be true for base elemental traits. 
 
 Additionally, they use field like "el_damage" and "el_defence" to affect elemental attack and defence, but these fields can be freely used by any traits. There are plenty of other traits related to elemental damage, but they are not **base elemental traits** and don't have the "elemental" field. For example Fire Immunity.
+
+- Race traits can be created freely, but they require icons. Races are located in traits_races.json, if you open it you will see that every trait has "icon" field. This way you specify the icon for your trait. These traits have a special field, "race", to separate them from others.
+
+All other traits can be added easily.
 
 ## Traits Fields
 Now let's talk about traits fields meaning.
