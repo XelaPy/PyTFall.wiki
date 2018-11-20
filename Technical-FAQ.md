@@ -12,7 +12,7 @@ If you want to do something with saves or persistent files, you must do it in bo
 - Make sure your antivirus doesn't interfere with the game. Sometimes AVs settings are too strict. Try to add the game to AV exceptions.
 - Try to launch the game with admin privileges.
 - Do not try to launch the game from its archive. Always unpack it to some folder first!
-- Try to delete presplash.png file from the game folder. In some rare cases it prevents the game from running.
+- Try to delete presplash.png file from the game folder. In some rare cases this file prevents the game from running.
 - Make sure files are not corrupted. Try to download the game again, and if possible put it on another drive, even if logical.
 
 ## If you get an error while playing
