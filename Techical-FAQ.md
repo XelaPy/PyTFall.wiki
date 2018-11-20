@@ -7,7 +7,7 @@ If you want to do something with saves or persistent files, you must do it in bo
 **First of all, if you have problems with our games and use special software like various optimizers which insert their code into all applications, disable them. We cannot know how they work with our games, because there are hundreds of them.**
 
 - Make sure you don't have unusual characters in the game path. Including your user name, if it's in the path too. For example, calling the game folder  ( ͡° ͜ʖ ͡°)  most likely won't end well. 
-- Additionally, outdated GPU drivers often cause many errors. Even if your error doesn't look like it happened because of the driver, it often does.
+- Outdated GPU drivers often cause many errors. Even if your error doesn't look like it happened because of the driver, it often does.
 - Do not unpack the game into system folders, such as C:/Program Files. Your OS may prevent the game from running for security reasons.
 - Make sure your antivirus doesn't interfere with the game. Sometimes AVs settings are too strict. Try to add the game to AV exceptions.
 - Try to launch the game with admin privileges.
