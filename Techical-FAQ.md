@@ -27,4 +27,4 @@ You can also report about the error (more about it below), because it may not be
 Find a file in the game folder, traceback.txt. The game creates it after every critical error. We need the text inside it to understand the error and fix it. If you cannot find the file, make a screenshot of the error and show it to us.
 
 ## If you get an error after adding new traits, items or characters
-The game totally supports it. If you get an error, you made an error somewhere, for example there are errors in your json files, or you put files in a wrong folder.
+The game totally supports it. If you get an error, you made an error somewhere, for example there are errors in your json files (see https://github.com/XelaPy/PyTFall/wiki/Json-format-issues), or you put files in a wrong folder.
