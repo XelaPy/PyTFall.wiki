@@ -12,8 +12,8 @@ If you want to do something with saves or persistent files, you must do it in bo
 - Make sure your antivirus doesn't interfere with the game. Sometimes AVs settings are too strict. Try to add the game to AV exceptions.
 - Try to launch the game with admin privileges.
 - Do not try to launch the game from its archive. Always unpack it to some folder first!
-- Make sure files are not corrupted. Try to download the game again, and if possible put it on another drive, even if logical.
 - Try to delete presplash.png file from the game folder. In some rare cases it prevents the game from running.
+- Make sure files are not corrupted. Try to download the game again, and if possible put it on another drive, even if logical.
 
 ## If you get an error while playing
 - If you loaded an old save after updating the game, it may cause issues. The older the save, the higher the possibility. We do our best to ensure updates won't break anything, but it's not always possible. Try to start a new game. 
@@ -25,3 +25,6 @@ You can also report about the error (more about it below), because it may not be
 - If you got an error without forcibly changing the game variables, please report about it. You can use either one of patreon pages or our Discord.
 
 Find a file in the game folder, traceback.txt. The game creates it after every critical error. We need the text inside it to understand the error and fix it. If you cannot find the file, make a screenshot of the error and show it to us.
+
+## If you get an error after adding new traits, items or characters
+The game totally supports it. If you get an error, you made an error somewhere, for example there are errors in your json files, or you put files in a wrong folder.
