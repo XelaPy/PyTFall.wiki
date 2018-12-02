@@ -23,6 +23,15 @@ Most items can only be equipped. Consumables can be used once and then disappear
 - type: field helps to sort out items. For instance, body slot may have armor or dress types. More examples can be found inside items jsons, there are a lot of them.
 - mod/min/max: bonus or penalty to the current/min/max stat value.
 - mod_skills: bonus or penalty to skills.
+`mod_skills: {"strip": [0, 1, 2, 3, 4]}`
+
+`Where:`
+`0: Multiplier to action counter`
+`1: Multiplier to training counter`
+`2: Multiplier to skill (when getting a total skill value)`
+`3: Adding to action counter`
+`4: Adding to training counter`
+
 - addtraits: adds traits.
 - removetraits: removes them.
 - locations: places (like shops) where you can find the item. See jsons for more examples.
