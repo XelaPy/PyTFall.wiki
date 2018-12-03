@@ -1,5 +1,6 @@
 Before beginning the tagging process, I strongly recommend you to read the tagging manual below.
 Note the we support only jpg and png pictures in packs, and not animated ones only.
+The game also supports webp pictures, but the tagger doesn't. So you may want to convert pictures to webp after tagging to save some space.
 
 ## Step 1. Select main tag.
 **SFW**: Any image without explicit nudity (not even a naked nipple) and obviously any sexual acts. Bikini would belong here (such nudity should not be considered explicit).
