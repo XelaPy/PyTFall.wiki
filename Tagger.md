@@ -3,7 +3,7 @@ To be used in the game pictures should be tagged, ie renamed according to their 
 Unique characters are in game/content/chars
 Random characters are in game/content/rchars
 
-For more information about tags see [this](https://www.pinkpetal.org/index.php?topic=3533.0) thread.
+For more information about tags see [this](https://github.com/XelaPy/PyTFall/wiki/Tags-meaning).
 
 To download the tagger, use these links:
 [Win 32 bit](https://www.dropbox.com/s/vslf2cs8p5ewtkj/Tag.exe?dl=0), [Win 64 bit](https://www.dropbox.com/s/n4jgckf62s25665/Tag-64.exe?dl=0)
