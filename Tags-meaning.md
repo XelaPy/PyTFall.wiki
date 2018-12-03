@@ -1,38 +1,39 @@
 Before beginning the tagging process, I strongly recommend you to read the tagging manual below.
 Note the we support only jpg and png pictures in packs, and not animated ones only.
-Step 1. Select main tag.
-SFW: Any image without explicit nudity (not even a naked nipple) and obviously any sexual acts. Bikini would belong here (such nudity should not be considered explicit).
-Nude: Any image with any explicit nudity but NO sexual acts of any kind. Bikini and lingerie do not fit here as long as they are not transparent (no see-through), topless does.
-Sex: Any image with sexual acts of any kind.
-Battle Sprite: backgroundless picture that looks suitable for battle. Yes, you have to remove background in graphics editor if needed (I recommend paint.net or GIMP) and save it as png to preserve transparency.
-Portrait: characters portraits without backgrounds, ie head only. Ideally there should be 1 portrait per emotion if possible. But at very least characters need happy, indifferent and sad portraits.
+
+## Step 1. Select main tag.
+**SFW**: Any image without explicit nudity (not even a naked nipple) and obviously any sexual acts. Bikini would belong here (such nudity should not be considered explicit).
+**Nude**: Any image with any explicit nudity but NO sexual acts of any kind. Bikini and lingerie do not fit here as long as they are not transparent (no see-through), topless does.
+**Sex**: Any image with sexual acts of any kind.
+**Battle Sprite**: backgroundless picture that looks suitable for battle. Yes, you have to remove background in graphics editor if needed (I recommend paint.net or GIMP) and save it as png to preserve transparency.
+**Portrait**: characters portraits without backgrounds, ie head only. Ideally there should be 1 portrait per emotion if possible. But at very least characters need happy, indifferent and sad portraits.
 Also ideally either clothes at portraits should be the same, or they should not be visible.
 
-Sprite: full sized pictures without background that suit portraits. Meaning that ideally there shouldn't be much difference in clothes between sprite and portrait pictures if portraits display clothes.
+**Sprite**: full sized pictures without background that suit portraits. Meaning that ideally there shouldn't be much difference in clothes between sprite and portrait pictures if portraits display clothes.
 We don't need many, but we need at least one, preferably with neutral expression.
 
-Step2. Select additional tags.
+## Step2. Select additional tags.
 Battle sprite doesn't need any additional tags, Portrait and Sprite need emotions. All others could use as many additional tags as possible.
 
 Emotions are quite intuitive. Note that emotion tags are not not mutually exclusive, often expression of the character is a mix of several emotions.
-No bg means png with no background, if it's not battle sprite, portrait or sprite.
-Simple bg means pictures with monochromatic and/or indeterminate background, usually it's pure white color or some abstract pattern.
+**No bg** means png with no background, if it's not battle sprite, portrait or sprite.
+**Simple bg** means pictures with monochromatic and/or indeterminate background, usually it's pure white color or some abstract pattern.
 Usually in both cases it's impossible to describe location, though sometimes you can say if it's indoors or outdoors.
 
-Outdoors and indoors; you can use one of them almost always, and when you can't, it's usually no bg or simple bg.
+**Outdoors and indoors**; you can use one of them almost always, and when you can't, it's usually no bg or simple bg.
 Here tags system becomes a bit hierarchical.
 For outdoors:
-urban: represents places inside of a city. It could be a street, a park, a market.
-wildness: represents places without any traces of civilization. It could be a forest, a cave, a meadow, even some old ruins.
-suburb: none of the above. Meaning that there are traces of civilization, like a road, a tavern or a small village, but clearly not a big city.
-nature: general tag that represents stuff like a lot of trees and plants. Ie for example urban+nature = park or garden, wildness+nature = forest or meadow.
+**urban**: represents places inside of a city. It could be a street, a park, a market.
+**wildness**: represents places without any traces of civilization. It could be a forest, a cave, a meadow, even some old ruins.
+**suburb**: none of the above. Meaning that there are traces of civilization, like a road, a tavern or a small village, but clearly not a big city.
+**nature**: general tag that represents stuff like a lot of trees and plants. Ie for example urban+nature = park or garden, wildness+nature = forest or meadow.
 For indoors:
-living: all rooms that look suitable for normal living, from bedroom to dining hall; even though one can live in warehouse, it's hardly normal.
-dungeon: pictures with dungeons/prisons/torturing rooms, ie anything suitable for bdsm stuff and slave training.
-public: clearly public places, from library to bar.
+**living**: all rooms that look suitable for normal living, from bedroom to dining hall; even though one can live in warehouse, it's hardly normal.
+**dungeon**: pictures with dungeons/prisons/torturing rooms, ie anything suitable for bdsm stuff and slave training.
+**public**: clearly public places, from library to bar.
 
 If picture is specific, it might have its own tag. These tags are mutually exclusive, and they cannot be used with tags like outdoors and indoors (the tagger will not let you).
-Specific tags are: beach, stage, onsen, pool.
+Specific tags are: b**each, stage, onsen, pool**.
 
 Clothes tags:
 everyday clothes: usual, standard clothes for the character. There are characters that stick to one certain type of clothes most of time, like armor or maid dress, this is especially useful for them.
