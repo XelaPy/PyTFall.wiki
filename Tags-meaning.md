@@ -3,9 +3,13 @@ Note the we support only jpg and png pictures in packs, and not animated ones on
 
 ## Step 1. Select main tag.
 **SFW**: Any image without explicit nudity (not even a naked nipple) and obviously any sexual acts. Bikini would belong here (such nudity should not be considered explicit).
+
 **Nude**: Any image with any explicit nudity but NO sexual acts of any kind. Bikini and lingerie do not fit here as long as they are not transparent (no see-through), topless does.
+
 **Sex**: Any image with sexual acts of any kind.
+
 **Battle Sprite**: backgroundless picture that looks suitable for battle. Yes, you have to remove background in graphics editor if needed (I recommend paint.net or GIMP) and save it as png to preserve transparency.
+
 **Portrait**: characters portraits without backgrounds, ie head only. Ideally there should be 1 portrait per emotion if possible. But at very least characters need happy, indifferent and sad portraits.
 Also ideally either clothes at portraits should be the same, or they should not be visible.
 
