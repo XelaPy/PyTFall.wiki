@@ -44,4 +44,31 @@ These lines should look like
 - "traits": a list of character traits. You can find them in game\content\db\traits, files are traits_body, traits_elements, traits_modificators and traits_skill.
 
 # Random Characters Data Fields
-Random characters have a bit different structure. They use "random_traits" field instead of "traits", where you can set up chance for every trait to be used. If some traits are mutually exclusive, the game will ignore others if one of them was randomly selected already. They also don't have some fields like "gold", "status" or "tier", those are controlled by the game (see examples in the rchars folder).
+Random characters have a bit different structure. They use "random_traits" field instead of "traits". They also don't have some fields like "status" or "tier", those are controlled by the game (see examples in the rchars folder).
+## General Fields
+- "id": unique identifier, mandatory field. Every character should have a unique identifier without spaces (you can use underscore character "_" instead of spaces if needed) that matches the name of the folder with characters pictures. If they won't match, the character will appear in the game, but without a single picture.
+- "desc": description, optional field. You can write here a short description that will be used at the character personal screen.
+- "origin": where is this character from. Like, game or show name. Used to group characters by origin in some cases.
+
+## Personal Fields
+- "full_race": actual name of character race. You can write anything here, and it will be visible in the game.
+- "color": an optional field, it sets the color of character name in dialogues. You can see the names of available colors in game\library\color.rpy.
+- "what_color": another optional field, it works just like "color", but sets the color for text said by character.
+- "height": character height, ie the size of her sprite in the game. Can be "tall", "short" and "average". It's average by default.
+- "gold": initial amount of gold. It's 0 by default.
+
+## Stats and Traits
+- "blocked_traits": a list of traits which should not be generated for the character. E.g:
+`        "blocked_traits": ["Nerd", "Psychic"]
+- "random_traits": a list of traits to be generated for the character. A list of trait-chance(%) pairs to be exact. If some traits are mutually exclusive, the game will ignore others if one of them was randomly selected already.
+These lines should look like
+`        "random_traits": [`
+        `["Abnormally Large Boobs", 50],`
+        `["Big Boobs", 100],`
+        `["Dawdler", 80],`
+        `["Not Human", 100],`
+        `["Slime", 100],`
+        `["Water", 15]`
+    `]
+
+- "default_attack_skill": the skill character uses in combat without weapons equipped. It's Fist Attack by default, but if for example character battle sprite has a sword, it makes sense to change it to sword attack.
