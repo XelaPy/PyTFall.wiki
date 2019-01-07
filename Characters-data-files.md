@@ -38,8 +38,9 @@ When you create a character, you should pick the closest of them, even if actual
 - "magic_skills": starting spells. By default character has none.
 You can find all attacks in game\code\be\skills.rpy.
 These lines should look like
-`        "default_attack_skill": "Fist Attack",`
-        `"magic_skills": ["Fire", "Fira"]`
+
+      "default_attack_skill": "Fist Attack",
+      "magic_skills": ["Fire", "Fira"]
 
 - "traits": a list of character traits. You can find them in game\content\db\traits, files are traits_body, traits_elements, traits_modificators and traits_skill.
 
@@ -59,16 +60,19 @@ Random characters have a bit different structure. They use "random_traits" field
 
 ## Stats and Traits
 - "blocked_traits": a list of traits which should not be generated for the character. E.g:
-`        "blocked_traits": ["Nerd", "Psychic"]
+
+        "blocked_traits": ["Nerd", "Psychic"]
+
 - "random_traits": a list of traits to be generated for the character. A list of trait-chance(%) pairs to be exact. If some traits are mutually exclusive, the game will ignore others if one of them was randomly selected already.
 These lines should look like
-`        "random_traits": [`
-        `["Abnormally Large Boobs", 50],`
-        `["Big Boobs", 100],`
-        `["Dawdler", 80],`
-        `["Not Human", 100],`
-        `["Slime", 100],`
-        `["Water", 15]`
-    `]
+
+      "random_traits": [
+        ["Abnormally Large Boobs", 50],
+        ["Big Boobs", 100],
+        ["Dawdler", 80],
+        ["Not Human", 100],
+        ["Slime", 100],
+        ["Water", 15]
+      ]
 
 - "default_attack_skill": the skill character uses in combat without weapons equipped. It's Fist Attack by default, but if for example character battle sprite has a sword, it makes sense to change it to sword attack.
