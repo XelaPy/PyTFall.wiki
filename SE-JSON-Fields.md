@@ -40,7 +40,7 @@ Marks Area Unlocked (the player can explore it).
 Travel time in days (how long it takes to get to this location from the city).
 Later converted to kilometers in the game.
 
-'"mobs": ["Bear", "Black Wolf", "Wolf"],'  
+`"mobs": ["Bear", "Black Wolf", "Wolf"],`  
 Mobs active at the area.
 
 `"unlocks": {`
