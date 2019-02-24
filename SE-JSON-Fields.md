@@ -1,6 +1,5 @@
 # Main Areas
 ## (Only exists as a marker for sub-areas that can be explored)
-
 `"id": "Cursed Forest",`  
 Name of the sub/main area. Must be unique in all cases.
 
@@ -69,10 +68,12 @@ Usually, this will be modified by modding scrips internally.
 Random Chars that can be found at this location.
 Daily chance to capture is increased the longer the team explored the location.
 
-`"items": {`
-    `"Worn Clothes": 34,`
-    `"Wooden Club": 34,`
-`},`  
+```json
+"items": {
+    "Worn Clothes": 34,
+    "Wooden Club": 34,
+},
+```
 Extra items bound explicitly to this location (Item ID: Chance to find the item).
 
 `"img": "content/gfx/bg/locations/fg_areas_northern.webp"`  
