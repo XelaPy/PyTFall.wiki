@@ -36,12 +36,17 @@ Description of this Area.
 `"unlocked": true,`  
 Marks Area Unlocked (the player can explore it).
 
+`"hazard": {"mp": 10}`
+Area hazards. Messes with stats of the exploration teams, this example will damage MP of every explorer by about 10 units per day.
+Damaging health may result in death in high-risk exploration runs.
+
 `"travel_time": 0.1,`  
 Travel time in days (how long it takes to get to this location from the city).
 Later converted to kilometers in the game.
 
 `"mobs": ["Bear", "Black Wolf", "Wolf"],`  
 Mobs active at the area.
+Combat vs Mobs may result in the death of one or all party members during high-risk exploration.
 
 `"unlocks": {`
    `"Deep Northern Forest": 99`
