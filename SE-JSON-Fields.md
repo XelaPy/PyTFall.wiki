@@ -26,6 +26,9 @@ Used for sorting in the interface, order them as you please.
 `"tier": 0.5,`  
 Difficulty of the area (0 - 10).
 
+`"exploration_multiplier": 1.0`  
+Directly affects the exploration rate of the area.
+
 `"area": "Northern Route",`  
 Main Area this (sub)area belongs to.
 
