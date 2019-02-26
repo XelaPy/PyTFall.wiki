@@ -47,7 +47,7 @@ Damaging health may result in death in high-risk exploration runs.
 
 `"travel_time": 0.1,`  
 Travel time in days (how long it takes to get to this location from the city).
-Later converted to kilometers in the game. Characters speed is 25 km/day.
+Later converted to kilometres in the game. Characters speed is 25 km/day.
 
 `"mobs": ["Bear", "Black Wolf", "Wolf"],`  
 Mobs active at the area.
@@ -67,7 +67,7 @@ Items marked for exploration are cut off by this price limit.
 `"chars": {},`  
 `{"Unique Char ID": [Area Explored %, Daily Chance %]}`  
 Unique Chars can be found at this location.
-Usually, this will be modified by modding scrips internally.
+Usually, this will be modified by modding scripts internally.
 
 `"rchars": {"any": [30, 10]},`  
 `{"Random Char ID": [Area Explored %, Daily Chance %]}`  
