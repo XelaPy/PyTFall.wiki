@@ -6,6 +6,9 @@ Name of the sub/main area. Must be unique in all cases.
 `"main": true,`  
 Marks Area as main.
 
+"stage": 1,
+Used for sorting in the interface, order them as you please.
+
 `"unlocked": true,`  
 Marks Area Unlocked (the player can explore it).
 
