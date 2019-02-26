@@ -47,7 +47,7 @@ Damaging health may result in death in high-risk exploration runs.
 
 `"travel_time": 0.1,`  
 Travel time in days (how long it takes to get to this location from the city).
-Later converted to kilometers in the game.
+Later converted to kilometers in the game. Characters speed is 25 km/day.
 
 `"mobs": ["Bear", "Black Wolf", "Wolf"],`  
 Mobs active at the area.
