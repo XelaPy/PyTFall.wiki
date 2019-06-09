@@ -27,6 +27,7 @@ Finally, attributes may include attribute `inevitable`. It means this attack can
 `buff` applies a buff to an ally, `damage_over_time` is used for poisons, `healing` heals the target, `revival` is for reviving spells.
 * effect and multiplier: control spells damage. Effect sums with the caster's stats and multiplier multiplies the final spell damage after all calculations.
 Work differently for special spells: for healing "effect": 0.1 means healing 10% of max health, for poisons it means damage the target by 10% of its health. For others like magical shields it's meaningless.
+* critpower: if positive, increases critical attacks damage. Otherwise reduces it. critpower 0.2 means +20% damage.
 * mp_cost, vitality_cost and health_cost: how much spell costs. If you have none of them, the spell/attack will be free. You also can use all three if you want.
 If value is less than 1, it acts as a percentage. For instance `"health_cost": 0.5` means the spell will cost 50% of caster max health. It's can't be 100%, but you can make it close, like 0.95 = 95%.
 * range: how far spell/attack can be used.  Can be from 1 to 4. Currently we have four rows in battle engine. Range 1 means it only can attack the closet row, while range 4 means no restrictions.
