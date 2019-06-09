@@ -1,4 +1,4 @@
-Adding new spells and attacks is not as simple as adding traits or characters. Not only you need to get a good animation somewhere, it requires a good deal of knowledge about how battle engine handles those animations.
+Adding new spells and attacks is not as simple as adding traits or characters. Not only you need to get a good animation somewhere, it requires a good deal of knowledge about how battle engine handles those animations. I suggest you to check how our attacks were made before trying to add yours.
 ## Json files
 You can find files descriping BE skills in `game\content\db\battle_skillls`, each of them should start with `bes_`to be recognized. Animations themselves can be located everywhere in the game directory, but usually we put them to `game\content\gfx`, more about it below.
 
@@ -183,3 +183,6 @@ where (192, 192) is size of one frame, (5, 8) is sheet rows and cols amount and 
 >     pause .12
 
 in this case we create animation called Fire Arrow cast, with different timing between frames.
+
+## Using the new spells/attacks
+After you finished everything, the new attack/spell should be added to the game to be usable. Melee/ranged attacks could be added to some items, for spells you could create scrolls, and any of them can be used by mods if you allow them to.
