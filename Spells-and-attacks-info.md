@@ -93,7 +93,7 @@ You can't predict how spell will look like before trying it in game, so if it do
 >         },
 gfx is the name of animation, and sfx is the sound used by it. duration is animation duration in seconds. aim works in the same way as cast works for attacker effect. anchor controls how we position spell. anchor[0.0, 0.0] is left top part of spell, anchor[1.0, 1.0] is right bottom, anchor[0.5, 0.5] is the center. You can use any values from 0 to 1 here, like [0,25, 0.75] if it looks good in battle engine.
 So in our case, we try to position center bottom of spell (anchor": [0.5, 1.0]) to bottom center of target ("point": "bc").
-For non symmetrical spells you should also add > "hflip": true to effects. It will mirror them when enemies use them on your party.
+For non symmetrical spells you should also add `"hflip": true` to effects. It will mirror them when enemies use them on your party.
 
 start_at allows to add pause before animation starts playing. Useful in some cases, for example for P2P class, when you have another animation playing before main animation.
 
