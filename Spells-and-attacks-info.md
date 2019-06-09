@@ -4,13 +4,13 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 
 ### Json files fieds
 * class: the logic used for the spell. 
-Most spells use **BE_Action** class, it simply shows spell animation where you want it to show. 
-**MultiAttack** class repeats the same attack multiple times, it's used for basic attacks like Axe Strike 2X. **ArrowsSkill** class requires three different animations: when character fires a projectile, the projectile itself and impact animation. 
-**P2P_Skil** is the same, but needs no firing animation.
-**BasicPoisonSpell** acts like BE_Action, but also applies poison effect to the target.
-**BasicHealingSpell** acts like BE_Action, but heals the target.
-**FullScreenCenteredArealSkill** should be used for full screen animations (1280x720).
-**ReviveSpell** is special class that can be used to revive an ally withing battle engine.
-**DefenceBuffSpell** applies a defensive buff to an ally.
-**ArealSkill** is for spells that target a big area rather than one character, but at the same time don't use full screen animation.
+1. Most spells use **BE_Action** class, it simply shows spell animation where you want it to show. 
+2. **MultiAttack** class repeats the same attack multiple times, it's used for basic attacks like Axe Strike 2X. 3. **ArrowsSkill** class requires three different animations: when character fires a projectile, the projectile itself and impact animation. 
+4. **P2P_Skil** is the same, but needs no firing animation.
+5. **BasicPoisonSpell** acts like BE_Action, but also applies poison effect to the target.
+6. **BasicHealingSpell** acts like BE_Action, but heals the target.
+7. **FullScreenCenteredArealSkill** should be used for full screen animations (1280x720).
+8. **ReviveSpell** is special class that can be used to revive an ally withing battle engine.
+9. **DefenceBuffSpell** applies a defensive buff to an ally.
+10. **ArealSkill** is for spells that target a big area rather than one character, but at the same time don't use full screen animation.
 **ATL_ArealSkill** is used for special cases, it uses animation function for the attack, ignoring all usual targeting options. Used when we need to position area spell in unusual way.
