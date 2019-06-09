@@ -16,7 +16,7 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 > **ATL_ArealSkill** is used for special cases, it uses animation function for the attack, ignoring all usual targeting options. Used when we need to position area spell in unusual way.
 
 * name: name of the attack/spell, must be unique.
-* menu_pos: how this attack/spell should be in battle engine menu compared to other attacks/spells. The lower, the higher.
+* menu_pos: where this attack/spell should be in battle engine menu compared to other attacks/spells. The lower the number, the higher the position.
 * attributes: control the logic of the spell. Expects a list of special attributes.
 One of them should be attack type: `melee, ranged, magic or status`. It controls stats used to deal the damage and defend from it. Melee is stuff like swords, ranged is stuff like bows, magic is any kind of spell, status is special things like magical shields or poisons.
 It also should include one or more elements used by the attack/spell. Possible elements are: `fire, water, air, earth, ice, electricity, light, darkness, physical, poison`. Simple non-magical attacks could have physical element only. While high tier attacks could even use everything at once.
