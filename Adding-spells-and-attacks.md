@@ -155,8 +155,11 @@ where (192, 192) is size of one frame, (5, 8) is sheet rows and cols amount and 
 * For more precise control, if you have multiple sprites you can load them using renpy language.
 > image Fire Arrow cast:
 >     "content/gfx/be/animations/flame_arrow/FlameArrow_1.webp"
+
 >     pause .06
+
 >     "content/gfx/be/animations/flame_arrow/FlameArrow_2.webp"
+
 >     pause .06
 >     "content/gfx/be/animations/flame_arrow/FlameArrow_3.webp"
 >     pause .06
