@@ -76,3 +76,22 @@ Cast part controls the position of animation. Quoting the code,
 >                         xpos = char.be.current_pos[0]
 >                         ypos = char.be.current_pos[1] + char.besprite_size[1] / 2 + yo
 So in other words, bc targets bottom center of character, tc top center, etc.
+yo means yoffset, ie we add 75 pixels to y position, to make spell look better. xo would do the same for x position.
+You can't predict how spell will look like before trying it in game, so if it doesn't look perfectly, manupulating yo and xo often helps.
+* main effect: actual spell animation
+>         "main_effect": {
+>             "gfx": "ice_2",
+>             "sfx": "content/sfx/sound/be/ice1.mp3",
+>             "duration": 1.5,
+>             "aim": {
+>                 "point": "bc",
+>                 "anchor": [0.5, 1.0],
+>                 "yo": 80
+>             },
+>             "start_at": 0,
+>             "zoom": 1.3
+>         },
+gfx is the name of animation, and sfx is the sound used by it. duration is animation duration in seconds. aim works in the same way as cast works for attacker effect. anchor controls how we position spell. anchor[0.0, 0.0] is left top part of spell, anchor[1.0, 1.0] is right bottom, anchor[0.5, 0.5] is the center. You can use any values from 0 to 1 here, like [0,25, 0.75] if it looks good in battle engine.
+So in our case, we try to position center bottom of spell (anchor": [0.5, 1.0]) to bottom center of target ("point": "bc").
+
+start_at allows to add pause before animation starts playing. Useful in some cases, for example for P2P class, when you have another animation playing before main animation.
