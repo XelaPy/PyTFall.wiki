@@ -14,6 +14,6 @@ You can find mobs data in game\content\db\mobs.json. Mob is a simplified creatur
 * attack_skills: non magic skills this mob can use.
 * magic_skills: spells this mob can use.
 ## Notes
-* Mobs still need mp, vitality and health to cast spells and attacks, they are not free for them.
+* Mobs still need mp, vitality and health to cast spells and attacks, spells are not free for them.
 * Ingame mobs can be built with different levels depending on location where you've met them. That can vary their power sometimes.
 * Images for mobs should be in png or webp format, with no backgrounds.
