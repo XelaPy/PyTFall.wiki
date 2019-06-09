@@ -35,4 +35,5 @@ Can be:
 > 1. all_enemies: all enemies are targeted.
 > 2. sa: one ally. Normally used for healing or buffs.
 > 3. all_allies: all allies, for example for mass healing.
-* piercing: can be true or false. If true, can attack enemies back row without the need to kill everyone on the front row.
+* piercing: can be true or false. If true, can attack enemies on back row without the need to kill everyone on the front row.
+* true_pierce: can be true or false. If true, and piercing is also true, spell can target enemies back row without damage penalty (usual penalty is -50% of damage).
