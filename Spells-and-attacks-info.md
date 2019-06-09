@@ -19,6 +19,7 @@ MitliAttacks have a few additional fields for animations:
 > 11. **ATL_ArealSkill** is used for special cases, it uses animation function for the attack, ignoring all usual targeting options. Used when we need to position area spell in unusual way. They use "atl" field for animation effects, which sets the name of animation function used for them.
 
 * name: name of the attack/spell, must be unique.
+* mn: menu name. If spell name is way too long for menus, you can use mn field for shorter version.
 * menu_pos: where this attack/spell should be in battle engine menu compared to other attacks/spells. The lower the number, the higher the position.
 * attributes: control the logic of the spell. Expects a list of special attributes.
 One of them should be attack type: `melee, ranged, magic or status`. It controls stats used to deal the damage and defend from it. Melee is stuff like swords, ranged is stuff like bows, magic is any kind of spell, status is special things like magical shields or poisons.
