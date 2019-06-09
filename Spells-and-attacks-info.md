@@ -22,4 +22,4 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 One of them should be attack type: `melee, ranged, magic or status`. It controls stats used to deal the damage and defend from it. Melee is stuff like swords, ranged is stuff like bows, magic is any kind of spell, status is special things like magical shields or poisons.
 It also should include one or more elements used by the attack/spell. Possible elements are: `fire, water, air, earth, ice, electricity, light, darkness, physical, poison`. Simple non-magical attacks could have physical element only. While high tier attacks could even use everything at once.
 Elements decide how effective this attack/spell will be, as the target may be weak or resistant to certain elements.
-Finally, attributes may include attribute `inevitable`. It means this attack cannot be dodged to matter what. Ideally should be used only for high tier attacks.
+Finally, attributes may include attribute `inevitable`. It means this attack cannot be dodged no matter what. Ideally should be used only for high tier attacks.
