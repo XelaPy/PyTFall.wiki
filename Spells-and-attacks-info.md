@@ -38,4 +38,41 @@ Can be:
 * piercing: can be true or false. If true, can attack enemies on back row without the need to kill everyone on the front row.
 * true_pierce: can be true or false. If true, and piercing is also true, spell can target enemies on back row without damage penalty (usual penalty is -50% of damage, unless you killed everyone on the front row). Ideally should be used for high tier attacks/spells.
 * desc: short description, used in interface. Can be any text.
-* tier: determines how powerful this spell is. Can be from 0 to 4. It doesn't actually control the damage, it tells the game how rare this spell should be. Tier 0 spells/attacks are common, all characters can use them. While tier 4 is  the most powerful, and only high level characters should have access to them.
+* tier: determines how powerful this spell/attack is. Can be from 0 to 4. It doesn't actually control the damage, it tells the game how rare this spell should be. Tier 0 spells/attacks are common, all characters can use them. While tier 4 is  the most powerful, and only high level characters should have access to them.
+* attacker_effects: animation (and sound) that plays before spell is activated, ie when character casts it.
+>         "attacker_effects": {
+>             "gfx": "cast_ice_1",
+>             "sfx": "default",
+>             "zoom": 1.5,
+>             "duration": 0.84,
+>             "cast": {
+>                 "point": "bc",
+>                 "yo": -75
+>             }
+gfx is the name of animation, and sfx is the sound used by it. We have default sounds for them, in which case default is used.
+zoom changes animation size, duration is animation duration in seconds (it's always important, the game hides animation immediately and starts next animation after waiting for duration, so if it's incorrect and the animation you use is actually longer or shorter, it will look weird).
+Cast part controls the position of animation. Quoting the code,
+>                 if type == "sopos":
+>                     xpos = char.be.default_pos[0] + char.besprite_size[0] / 2
+>                     ypos = char.be.default_pos[1] + yo
+
+>                 if type == "pos":
+>                     xpos = char.be.current_pos[0]
+>                     ypos = char.be.current_pos[1] + yo
+>                 elif type == "center":
+>                     xpos = char.be.current_pos[0] + char.besprite_size[0] / 2
+>                     ypos = char.be.current_pos[1] + char.besprite_size[1] / 2 + yo
+>                 elif type == "tc":
+>                     xpos = char.be.current_pos[0] + char.besprite_size[0] / 2
+>                     ypos = char.be.current_pos[1] + yo
+>                 elif type == "bc":
+>                     xpos = char.be.current_pos[0] + char.besprite_size[0] / 2
+>                     ypos = char.be.current_pos[1] + char.besprite_size[1] + yo
+>                 elif type == "fc":
+>                     if char.be.row in [0, 1]:
+>                         xpos = char.be.current_pos[0] + char.besprite_size[0]
+>                         ypos = char.be.current_pos[1] + char.besprite_size[1] / 2 + yo
+>                     else:
+>                         xpos = char.be.current_pos[0]
+>                         ypos = char.be.current_pos[1] + char.besprite_size[1] / 2 + yo
+So in other words, bc targets bottom center of character, tc top center, etc.
