@@ -7,7 +7,7 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 > 1. Most spells use **BE_Action** class, it simply shows spell animation near the single target.
 > 2. **MultiAttack** class repeats the same attack multiple times, it's used for basic attacks like Axe Strike 2X. 
 > 3. **ArrowsSkill** class requires three different animations: when character fires a projectile, the projectile itself and impact animation. 
-> 4. **P2P_Skil** is the same, but needs no firing animation. ArrowsSkill and P2P_Skil show projectile flying to the target and then doing something to it, rather than showing animation instantly on the target.
+> 4. **P2P_Skil** is the same, but needs no firing animation. ArrowsSkill and P2P_Skil show projectile flying to the target and then doing something to it, rather than showing animation instantly like all other classes do.
 > 5. **BasicPoisonSpell** acts like BE_Action, but also applies poison effect to the target.
 > 6. **BasicHealingSpell** acts like BE_Action, but heals the target.
 > 7. **FullScreenCenteredArealSkill** should be used for full screen animations (1280x720).
