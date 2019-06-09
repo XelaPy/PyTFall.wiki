@@ -140,3 +140,8 @@ Arrow skill class expects animations for firing (for example some facncy magical
 >             "gfx": "emerald_bow_arrow_webm",
 >             "duration": 0.76
 Note that P2P_Skill class expects only projectile_effects.
+
+## Loading animations
+There are different ways to load battle animations into the game without writing a single line of code, depedning on animation itself.
+* If animation is a list of sprites of the same size, you can create a folder for it in`game\content\gfx\animations`and put animation inside. Sprites lists in this folder animated automatically. For example, folder named `coin_top 0.13 1` will create in game animation called coin_top, with 0.13 seconds between frames, and looped.
+`coin_top 0.13` would be non looped.
