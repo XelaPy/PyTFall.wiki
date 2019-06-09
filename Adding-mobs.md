@@ -6,7 +6,7 @@ You can find mobs data in game\content\db\mobs.json. Mob is a simplified creatur
 * battle_sprite: path to sprite used in battle. Must look at right.
 * portrait: path to portrait image used mostly in menus. Preferably should look at right.
 * race: can be any text, does not have any logic behind it. Used in menus.
-* min_lvl: used for sorting mobs in bestiary. The lover, the higher.
+* min_lvl: used for sorting mobs in bestiary. The lower, the higher.
 * basetraits: classes used my the mob. Can be one or two.
 * stats: additional bonuses to stats after game builds mob. For instance, attack: 50 will give the mob +50% of its max possible attack.
 * skills: can be used to improve mob skills, but not used atm.
