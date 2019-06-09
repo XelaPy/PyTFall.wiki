@@ -128,3 +128,13 @@ For some ice based spells we use shatter, the target sprite will be shattered to
 >             "initial_pause": 0.95,
 >             "duration": 0.75
 >         }
+* arrow skills effects:
+Arrow skill class expects animations for firing (for example some facncy magical bow animation) and for projectile (for example some magical arrow). You add them in a usual way.
+>         "firing_effects": {
+>             "gfx": "emerald_bow_webm",
+>             "sfx": "content/sfx/sound/be/elf_bow.ogg",
+>             "duration": 0.86
+>         },
+>         "projectile_effects": {
+>             "gfx": "emerald_bow_arrow_webm",
+>             "duration": 0.76
