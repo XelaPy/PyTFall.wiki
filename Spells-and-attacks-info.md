@@ -153,31 +153,31 @@ I'll explain channels meaning now. In renpy video files use channels, and one ch
 For example, `image simple_spray_attack = Transform(FilmStrip("content/gfx/be/filmstrips/spray.webp", (192, 192), (5, 8), .03, loop=False), zoom=1.2)`
 where (192, 192) is size of one frame, (5, 8) is sheet rows and cols amount and .03 is time between frames.
 * For more precise control, if you have multiple sprites you can load them using renpy language.
-`   image Fire Arrow cast:`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_1.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_2.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_3.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_4.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_5.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_6.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_7.webp"`
-        `pause .06`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_8.webp"`
-        `pause .09`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_9.webp"`
-        `pause .09`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_10.webp"`
-        `pause .12`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_11.webp"`
-        `pause .12`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_12.webp"`
-        `pause .12`
-        `"content/gfx/be/animations/flame_arrow/FlameArrow_13.webp"`
-        `pause .12`
+   `image Fire Arrow cast:
+        "content/gfx/be/animations/flame_arrow/FlameArrow_1.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_2.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_3.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_4.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_5.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_6.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_7.webp"
+        pause .06
+        "content/gfx/be/animations/flame_arrow/FlameArrow_8.webp"
+        pause .09
+        "content/gfx/be/animations/flame_arrow/FlameArrow_9.webp"
+        pause .09
+        "content/gfx/be/animations/flame_arrow/FlameArrow_10.webp"
+        pause .12
+        "content/gfx/be/animations/flame_arrow/FlameArrow_11.webp"
+        pause .12
+        "content/gfx/be/animations/flame_arrow/FlameArrow_12.webp"
+        pause .12
+        "content/gfx/be/animations/flame_arrow/FlameArrow_13.webp"
+        pause .12`
 in this case we create animation called Fire Arrow cast, with different timing between frames.
