@@ -4,7 +4,7 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 
 ### Json files fieds
 * class: the logic used for the spell. 
-> 1. Most spells use **BE_Action** class, it simply shows spell animation where you want it to show. 
+> 1. Most spells use **BE_Action** class, it simply shows spell animation near the single target.
 > 2. **MultiAttack** class repeats the same attack multiple times, it's used for basic attacks like Axe Strike 2X. 3. **ArrowsSkill** class requires three different animations: when character fires a projectile, the projectile itself and impact animation. 
 > 4. **P2P_Skil** is the same, but needs no firing animation.
 > 5. **BasicPoisonSpell** acts like BE_Action, but also applies poison effect to the target.
