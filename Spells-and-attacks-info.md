@@ -30,3 +30,8 @@ Work differently for special spells: for healing "effect": 0.1 means healing 10%
 * mp_cost, vitality_cost and health_cost: how much spell costs. If you have none of them, the spell/attack will be free. You also can use all three if you want.
 If value is less than 1, it acts as a percentage. For instance `"health_cost": 0.5` means the spell will cost 50% of caster max health. It's can't be 100%, but you can make it close, like 0.95 = 95%.
 * range: how far spell/attack can be used.  Can be from 1 to 4. Currently we have four rows in battle engine. Range 1 means it only can attack the closet row, while range 4 means no restrictions.
+* type: who can be targeted by this spell/attack. By default it's one enemy, so we use this field only when we need another target(s). 
+Can be: 
+> 1. all_enemies: all enemies are targeted.
+> 2. sa: one ally. Normally used for healing or buffs.
+> 3. all_allies: all allies, for example for mass healing.
