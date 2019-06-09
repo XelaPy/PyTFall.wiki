@@ -138,3 +138,4 @@ Arrow skill class expects animations for firing (for example some facncy magical
 >         "projectile_effects": {
 >             "gfx": "emerald_bow_arrow_webm",
 >             "duration": 0.76
+Note that P2P_Skill class expects only projectile_effects.
