@@ -25,3 +25,7 @@ Elements decide how effective this attack/spell will be, as the target may be we
 Finally, attributes may include attribute `inevitable`. It means this attack cannot be dodged no matter what. Ideally should be used only for high tier attacks.
 * kind: should be used for unusual spells that don't just damage enemy.
 `buff` applies a buff to an ally, `damage_over_time` is used for poisons, `healing` heals the target, `revival` is for reviving spells.
+* effect and multiplier: control spells damage. Effect sums with the caster's stats and multiplier multiplies the final spell damage after all calculations.
+Work differently for special spells: for healing "effect": 0.1 means healing 10% of max health, for poisons it means damage the target by 10% of its health. For others like magical shields it's meaningless.
+* mp_cost, vitality_cost and health_cost: how much spell costs. If you have none of them, the spell/attack will be free. You also can use all three if you want.
+If value is less than 1, it acts as a percentage. For instance "health_cost": 0.99 means the spell will cost 99% of caster max health.
