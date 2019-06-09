@@ -14,7 +14,7 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 > 8. **ReviveSpell** is special class that can be used to revive an ally withing battle engine.
 > 9. **DefenceBuffSpell** applies a defensive buff to an ally.
 > 10. **ArealSkill** is for spells that target a big area rather than one character, but at the same time don't use full screen animation.
-> **ATL_ArealSkill** is used for special cases, it uses animation function for the attack, ignoring all usual targeting options. Used when we need to position area spell in unusual way.
+> 11. **ATL_ArealSkill** is used for special cases, it uses animation function for the attack, ignoring all usual targeting options. Used when we need to position area spell in unusual way.
 
 * name: name of the attack/spell, must be unique.
 * menu_pos: where this attack/spell should be in battle engine menu compared to other attacks/spells. The lower the number, the higher the position.
