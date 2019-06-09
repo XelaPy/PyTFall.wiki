@@ -23,3 +23,5 @@ One of them should be attack type: `melee, ranged, magic or status`. It controls
 It also should include one or more elements used by the attack/spell. Possible elements are: `fire, water, air, earth, ice, electricity, light, darkness, physical, poison`. Simple non-magical attacks could have physical element only. While high tier attacks could even use everything at once.
 Elements decide how effective this attack/spell will be, as the target may be weak or resistant to certain elements.
 Finally, attributes may include attribute `inevitable`. It means this attack cannot be dodged no matter what. Ideally should be used only for high tier attacks.
+* kind: should be used for unusual spells that don't just damage enemy.
+`buff` applies a buff to an ally, `damage_over_time` is used for poisons, `healing` heals the target, `revival` is for reviving spells.
