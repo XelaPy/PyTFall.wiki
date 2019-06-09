@@ -36,4 +36,6 @@ Can be:
 > 2. sa: one ally. Normally used for healing or buffs.
 > 3. all_allies: all allies, for example for mass healing.
 * piercing: can be true or false. If true, can attack enemies on back row without the need to kill everyone on the front row.
-* true_pierce: can be true or false. If true, and piercing is also true, spell can target enemies back row without damage penalty (usual penalty is -50% of damage).
+* true_pierce: can be true or false. If true, and piercing is also true, spell can target enemies on back row without damage penalty (usual penalty is -50% of damage, unless you killed everyone on the front row). Ideally should be used for high tier attacks/spells.
+* desc: short description, used in interface. Can be any text.
+* tier: determines how powerful this spell is. Can be from 0 to 4. It doesn't actually control the damage, it tells the game how rare this spell should be. Tier 0 spells/attacks are common, all characters can use them. While tier 4 is  the most powerful, and only high level characters should have access to them.
