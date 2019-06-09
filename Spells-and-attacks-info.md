@@ -107,3 +107,20 @@ which means no special effect, and
 >             "gfx": "battle_bounce"
 >         },
 which means numbers will shake a bit.
+* target_death_effect: what happens to the target if it dies after spell/attack was used on it. In most cases we use dissolve, ie it slowly disappears. You already know what initial_pause and duration mean.
+>         "target_death_effect": {
+>             "gfx": "dissolve",
+>             "initial_pause": 0.6,
+>             "duration": 0.5
+>         }
+For some ice based spells we use shatter, the target sprite will be shattered to pieces.
+>         "target_death_effect": {
+>             "gfx": "shatter",
+>             "initial_pause": 4.7,
+>             "duration": 0.2
+>         }
+* dodge_effect: if attack can be dodged, it could be used to set up timings to make dodging look cooler.
+>         "dodge_effect": {
+>             "initial_pause": 0.95,
+>             "duration": 0.75
+>         }
