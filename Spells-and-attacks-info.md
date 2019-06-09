@@ -119,7 +119,7 @@ For some ice based spells we use shatter, the target sprite will be shattered to
 >             "initial_pause": 4.7,
 >             "duration": 0.2
 >         }
-* dodge_effect: if attack can be dodged, it could be used to set up timings to make dodging look cooler.
+* dodge_effect: if attack can be dodged, it could be used to set up timings to make dodging look cooler. Not a mandatory field.
 >         "dodge_effect": {
 >             "initial_pause": 0.95,
 >             "duration": 0.75
