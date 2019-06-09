@@ -7,9 +7,7 @@ You can find files descriping BE skills in `game\content\db\battle_skillls`, eac
 > 1. Most spells use **BE_Action** class, it simply shows spell animation near the single target.
 > 2. **MultiAttack** class repeats the same attack multiple times, it's used for basic attacks like Axe Strike 2X. 
 MitliAttacks have a few additional fields for animations:
-`>             "sd_duration": 0.4,`
-`>             "interval": 0.3,`
-`>             "scale": [150, 150]`
+"sd_duration"` , "interval"`, `"scale"`.
 sd_duration is duration of one instance of attack, interval is time between instances of attack, scale resizes them if you need it.
 > 3. **ArrowsSkill** class requires three different animations: when character fires a projectile, the projectile itself and impact animation. 
 > 4. **P2P_Skil** is the same, but needs no firing animation. ArrowsSkill and P2P_Skil show projectile flying to the target and then doing something to it, rather than showing animation instantly like all other classes do.
