@@ -96,6 +96,14 @@ So in our case, we try to position center bottom of spell (anchor": [0.5, 1.0]) 
 
 start_at allows to add pause before animation starts playing. Useful in some cases, for example for P2P class, when you have another animation playing before main animation.
 
-* target_sprite_damage_effect"
-how target reacts to be damaged by spell/attack. We have a number of hardcoded effects, adding new ones needs you to know how to code in renpy. initial_pause is pause before we show this effect, and duration is its duration in seconds.
+* target_sprite_damage_effect: how target reacts to be damaged by spell/attack. We have a number of hardcoded effects, adding new ones needs you to know how to code in renpy. initial_pause is pause before we show this effect, and duration is its duration in seconds.
 You can find the existing damage effects by searching for target_sprite_damage_effect in skills json files. or by checking show_target_sprite_damage_effect function in game\code\be\core.rpy
+* target_damage_effect: effect applied to damage numbers above target head. In theory it can support many effects, but we use only two so far:
+>         "target_damage_effect": {
+>             "gfx": ""
+>         }
+which means no special effect, and
+>         "target_damage_effect": {
+>             "gfx": "battle_bounce"
+>         },
+which means numbers will shake a bit.
