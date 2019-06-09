@@ -1,4 +1,4 @@
-Mobs data located in game\content\db\mobs.json. Mob is a simplified creature used only as an enemy withing battle engine.
+You can find mobs data in game\content\db\mobs.json. Mob is a simplified creature used only as an enemy withing battle engine.
 ## Json fileds
 * name: name of the mob, must be unique.
 * desc: description, can be any not too long text.
