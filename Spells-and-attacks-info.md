@@ -142,6 +142,42 @@ Arrow skill class expects animations for firing (for example some facncy magical
 Note that P2P_Skill class expects only projectile_effects.
 
 ## Loading animations
-There are different ways to load battle animations into the game without writing a single line of code, depedning on animation itself.
+There are different ways to load battle animations into the game, depending on animation itself.
 * If animation is a list of sprites of the same size, you can create a folder for it in`game\content\gfx\animations`and put animation inside. Sprites lists in this folder animated automatically. For example, folder named `coin_top 0.13 1` will create in game animation called coin_top, with 0.13 seconds between frames, and looped.
 `coin_top 0.13` would be non looped.
+* if your animation is a webm video (most of our animations are), you can put it into `game\content\gfx\autowebm` and name its folder in a special way.
+Folders there consist of 3 parts: animation name, the amount of loops and channel used by this animation.
+for example, `angel_bow_webm 1 main_gfx_bow` creates animation called angel_bow_webm which repeats one time and uses channel main_gfx_bow. While `big_food_1 inf` creates animation called big_food_1 and looped infinitely.
+I'll explain channels meaning now. In renpy video files use channels, and one channel can play one file. So in cases when we have to play two or more videos we have to set another channels to some of them. When you show how a bow fires an arrow, at some point you have no choice but to show bow and arrow videos at the same time, hence in such cases another channel is needed.
+* If your animation is a sprite sheet, you need to put it into game\content\gfx\be\filmstrips and then load adding a line into the code.
+For example, `image simple_spray_attack = Transform(FilmStrip("content/gfx/be/filmstrips/spray.webp", (192, 192), (5, 8), .03, loop=False), zoom=1.2)`
+where (192, 192) is size of one frame, (5, 8) is sheet rows and cols amount and .03 is time between frames.
+* For more precise control, if you have multiple sprites you can load them using renpy language.
+>    image Fire Arrow cast:
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_1.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_2.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_3.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_4.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_5.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_6.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_7.webp"
+>         pause .06
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_8.webp"
+>         pause .09
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_9.webp"
+>         pause .09
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_10.webp"
+>         pause .12
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_11.webp"
+>         pause .12
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_12.webp"
+>         pause .12
+>         "content/gfx/be/animations/flame_arrow/FlameArrow_13.webp"
+>         pause .12
+in this case we create animation called Fire Arrow cast, with different timing between frames.
